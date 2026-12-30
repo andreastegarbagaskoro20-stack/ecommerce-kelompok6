@@ -95,6 +95,10 @@
                     </td>
 
                     <td style="padding:15px 18px; font-size:13px; color:#687186;">
+                        {{ $product->pj->name ?? '-' }}
+                    </td>
+
+                    <td style="padding:15px 18px; font-size:13px; color:#687186;">
                         @if ($product->voucher)
                         <span style="background:#EAF1F8; color:#456B9A; padding:5px 8px; border-radius:5px; font-size:11px; font-weight:600;">
                             {{ $product->voucher->code }}
